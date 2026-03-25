@@ -1,0 +1,4 @@
+venv/
+venv311/
+*.so
+__pycache__/
